@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти і взаємодія — Історія мобільних телефонів</title>
+    <link rel="icon" type="image/png" href="../logo/logo.png">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Головна</a></li>
+                <li><a href="materials.html">Матеріали</a></li>
+                <li><a href="about.html">Про мене</a></li>
+                <li><a href="resources.html">Джерела</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Контакти і взаємодія</h1>
+        <section id="block_introduction">
+            <h2>Зворотний зв'язок та запитання щодо проєкту</h2>
+            <p>Оберіть зручний тематичний канал звернення, перегляньте часті запитання або скористайтеся формою нижче.</p>
+        </section>
+        <hr>
+        <section id="block1_contact_channels">
+            <h2>1. Тематичні способи звернення</h2>
+            <ul>
+                <li>
+                    <h3><strong>Уточнення історичних фактів та камер</strong></h3>
+                    <p>Якщо ви помітили неточність у описах поколінь зв'язку, камер чи мобільних застосунків скористайтеся формою зворотного зв'язку нижче.</p>
+                </li>
+                <li>
+                    <h3><strong>Запитання про навчання та ООП</strong></h3>
+                    <p>Для запитань щодо навчального шляху, практики з <mark>C++</mark> і <mark>C#</mark> або принципів <abbr title="Об'єктно-орієнтоване програмування">ООП</abbr> скористайтеся формою зворотного зв'язку нижче.</p>
+                </li>
+            </ul>
+        </section>
+        <section id="block2_faq">
+            <h2>2. Часті запитання (FAQ)</h2>
+            <details>
+                <summary>Чи зберігаються дані, введені у форму на цій сторінці?</summary>
+                <p>Ні, форма має виключно навчальний характер і не підключена до серверної обробки чи бази даних.</p>
+            </details>
+            <details>
+                <summary>Де знайти докладніше про камери та мобільні застосунки?</summary>
+                <p>Детальні розбори винесені на сторінку <a href="materials.html">Матеріали</a>, а загальна хронологія — на <a href="../index.html">Головну</a> сторінку.</p>
+            </details>
+        </section>
+        <section id="block3_contact_form">
+            <h2>3. Навчальна форма зворотного зв'язку</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Надіслати запитання або відгук</legend>
+                    <p>
+                        <label for="name">Ваше ім'я:</label><br>
+                        <input id="name" name="name" type="text" required >
+                    </p>
+
+                    <p>
+                        <label for="email">Електронна пошта:</label><br>
+                        <input id="email" name="email" type="email" required>
+                    </p>
+                    <p>
+                        <label for="topic">Тема звернення:</label><br>
+                        <select id="topic" name="topic">
+                            <option value="history_facts">Історія телефонів та покоління зв'язку</option>
+                            <option value="cameras_apps">Камери та мобільні застосунки</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="message">Повідомлення:</label><br>
+                        <textarea id="message" name="message" rows="4" cols="40"></textarea>
+                    </p>
+                    <p>
+                        <button type="submit">Надіслати звернення</button>
+                    </p>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <hr>
+            <p><strong>Історія мобільних телефонів</strong> — навчальний проєкт, варіант 20.</p>
+            <p>Автор: Федюк Денис. <time datetime="2026">2026 рік</time>.</p>
+            <p>Контакт: <a href="mailto:student_hpk@example.com">student_hpk@example.com</a></p>
+            <p><a href="#block_introduction">На початок сторінки</a></p>
+    </footer>
+</body>
+</html>
